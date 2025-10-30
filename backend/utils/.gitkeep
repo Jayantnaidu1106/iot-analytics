@@ -1,0 +1,16 @@
+// Utility functions and helpers
+// 
+// Example:
+// const formatDate = (date) => {
+//   return new Date(date).toISOString();
+// };
+//
+// const validateEmail = (email) => {
+//   const re = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+//   return re.test(email);
+// };
+//
+// module.exports = {
+//   formatDate,
+//   validateEmail
+// };
