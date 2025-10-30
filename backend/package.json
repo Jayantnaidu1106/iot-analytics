@@ -6,6 +6,10 @@
   "scripts": {
     "start": "node server.js",
     "dev": "nodemon server.js",
+    "generate": "node scripts/generateData.js",
+    "generate:small": "node scripts/generateData.js --count=10000",
+    "generate:medium": "node scripts/generateData.js --count=100000",
+    "generate:large": "node scripts/generateData.js --count=1000000",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "keywords": [
